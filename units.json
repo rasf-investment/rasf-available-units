@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-10T19:13:05.114639+03:00",
+  "updated": "2026-11-15T13:03:56.540551+03:00",
   "units": [
     {
       "id": "erqah1-a104",
@@ -102,6 +102,23 @@
       "licenseNumber": "7201216789",
       "listingUrl": "https://sa.aqar.fm/6955148",
       "mapUrl": "https://maps.app.goo.gl/82S3qAyKChgBzoJf7"
+    },
+    {
+      "id": "mandivilla-22",
+      "project": "ماندفيلا",
+      "neighborhood": "حي أم الحمام الغربي",
+      "unitNumber": "22",
+      "floor": "الأرضي والأول وملحق",
+      "area": 362.65,
+      "furnishing": "",
+      "position": "",
+      "description": "فيلا دوبلكس متصلة (الدور الأرضي والأول وملحق) — مسطح البناء 256.66 م². الدور الأرضي: مجلس، غرفة طعام، غرفة معيشة، مطبخ، حمامان، غرفة سائق مع حمام، مسبح، مدخلان. الدور الأول: غرفة نوم ماستر (مع حمام وغرفة تبديل ملابس وتراس خاص)، 3 غرف نوم، 3 حمامات، معيشة عائلية. الملحق (السطح): غرفة خادمة مع حمام، غرفة غسيل، سطح.",
+      "rentSingle": 200000,
+      "rentTwo": 230000,
+      "extraFees": null,
+      "licenseNumber": "7201224757",
+      "listingUrl": "https://sa.aqar.fm/6964351",
+      "mapUrl": "https://maps.app.goo.gl/rxAKK4WVwJ9bKcDH7"
     }
   ]
 }
