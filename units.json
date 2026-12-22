@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T17:08:40.706291+03:00",
+  "updated": "2026-12-22T11:10:55.187482+03:00",
   "units": [
     {
       "id": "erqah1-a104",
@@ -17,6 +17,23 @@
       "licenseNumber": "7201144178",
       "listingUrl": "https://sa.aqar.fm/6893757",
       "mapUrl": "https://maps.app.goo.gl/NLfETE4743795EJB6"
+    },
+    {
+      "id": "araka11-a2",
+      "project": "عراقة 11",
+      "neighborhood": "حي العارض",
+      "unitNumber": "A2",
+      "floor": "الأرضي",
+      "area": 114.07,
+      "furnishing": "المطبخ راكب",
+      "position": "",
+      "description": "3 غرف نوم - مجلسان - صالة - مطبخ - 4 دورات مياه - غرفة خادمة - بلكونة - مسبح خاص - ارتدادان - موقفان خاصان",
+      "rentSingle": 80000,
+      "rentTwo": 80000,
+      "extraFees": null,
+      "licenseNumber": "7201310700",
+      "listingUrl": "https://sa.aqar.fm/7014659",
+      "mapUrl": "https://maps.app.goo.gl/5915ggBLnL36iSgn8"
     },
     {
       "id": "araka11-c10",
@@ -53,6 +70,23 @@
       "mapUrl": "https://maps.app.goo.gl/5915ggBLnL36iSgn8"
     },
     {
+      "id": "araka11-d3",
+      "project": "عراقة 11",
+      "neighborhood": "حي العارض",
+      "unitNumber": "D3",
+      "floor": "الأرضي",
+      "area": 130.32,
+      "furnishing": "المطبخ راكب",
+      "position": "",
+      "description": "3 غرف نوم - مجلسان - صالة - مطبخ - 4 دورات مياه - غرفة خادمة - بلكونة - مسبح خاص - ارتدادان - موقفان خاصان",
+      "rentSingle": 80000,
+      "rentTwo": 80000,
+      "extraFees": null,
+      "licenseNumber": "7201310707",
+      "listingUrl": "https://sa.aqar.fm/7014660",
+      "mapUrl": "https://maps.app.goo.gl/5915ggBLnL36iSgn8"
+    },
+    {
       "id": "araka11-e1",
       "project": "عراقة 11",
       "neighborhood": "حي العارض",
@@ -67,6 +101,57 @@
       "extraFees": 3000,
       "licenseNumber": "7201076846",
       "listingUrl": "https://sa.aqar.fm/6814667",
+      "mapUrl": "https://maps.app.goo.gl/5915ggBLnL36iSgn8"
+    },
+    {
+      "id": "araka11-e2",
+      "project": "عراقة 11",
+      "neighborhood": "حي العارض",
+      "unitNumber": "E2",
+      "floor": "الأرضي",
+      "area": 134.45,
+      "furnishing": "المطبخ راكب",
+      "position": "",
+      "description": "3 غرف نوم - مجلسان - صالة - مطبخ - 4 دورات مياه - غرفة خادمة - بلكونة - مسبح خاص - ارتدادان - موقفان خاصان",
+      "rentSingle": 80000,
+      "rentTwo": 80000,
+      "extraFees": null,
+      "licenseNumber": "7201310710",
+      "listingUrl": "https://sa.aqar.fm/7014663",
+      "mapUrl": "https://maps.app.goo.gl/5915ggBLnL36iSgn8"
+    },
+    {
+      "id": "araka11-e3",
+      "project": "عراقة 11",
+      "neighborhood": "حي العارض",
+      "unitNumber": "E3",
+      "floor": "الأرضي",
+      "area": 130.32,
+      "furnishing": "المطبخ راكب",
+      "position": "",
+      "description": "3 غرف نوم - مجلسان - صالة - مطبخ - 4 دورات مياه - غرفة خادمة - بلكونة - مسبح خاص - ارتدادان - موقفان خاصان",
+      "rentSingle": 80000,
+      "rentTwo": 80000,
+      "extraFees": null,
+      "licenseNumber": "7201310721",
+      "listingUrl": "https://sa.aqar.fm/7014667",
+      "mapUrl": "https://maps.app.goo.gl/5915ggBLnL36iSgn8"
+    },
+    {
+      "id": "araka11-f3",
+      "project": "عراقة 11",
+      "neighborhood": "حي العارض",
+      "unitNumber": "F3",
+      "floor": "الأرضي",
+      "area": 114.1,
+      "furnishing": "المطبخ راكب",
+      "position": "",
+      "description": "3 غرف نوم - مجلسان - صالة - مطبخ - 4 دورات مياه - غرفة خادمة - بلكونة - مسبح خاص - ارتدادان - موقفان خاصان",
+      "rentSingle": 80000,
+      "rentTwo": 80000,
+      "extraFees": null,
+      "licenseNumber": "7201310714",
+      "listingUrl": "https://sa.aqar.fm/7014666",
       "mapUrl": "https://maps.app.goo.gl/5915ggBLnL36iSgn8"
     },
     {
